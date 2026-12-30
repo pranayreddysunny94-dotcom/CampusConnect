@@ -2,7 +2,7 @@
 const events = [
     {
         eventId: "ACT101",
-        eventName: "Full-Stack Development Workshop",
+        eventName: "Advanced Full-Stack Development Workshop",
         category: "Technical Workshop",
         department: "Department of Computer Science",
         description: "A practical workshop covering frontend and backend web development.",
