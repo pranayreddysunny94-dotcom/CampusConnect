@@ -14,16 +14,36 @@ block content
           |  #{event.eventId}
 
         p
+          strong Event Category:
+          |  #{event.category}
+
+        p
+          strong Organizing Department:
+          |  #{event.department}
+
+        p
           strong Date:
           |  #{event.date}
+
+        p
+          strong Time:
+          |  #{event.time}
 
         p
           strong Venue:
           |  #{event.venue}
 
         p
+          strong Event Coordinator:
+          |  #{event.coordinator}
+
+        p
           strong Registration Deadline:
           |  #{event.deadline}
+
+        p
+          strong Registration Status:
+          |  #{event.status}
 
         if event.status === 'Open'
           h3.h5.mt-4 Registration Form
@@ -39,7 +59,12 @@ block content
 
             .mb-3
               label.form-label(for='department') Department
-              input#department.form-control(type='text', required)
+              select#department.form-select(required)
+                option(value='') Select Department
+                option(value='Computer Science') Computer Science
+                option(value='Artificial Intelligence') Artificial Intelligence
+                option(value='Information Technology') Information Technology
+                option(value='Research') Research
 
             .mb-3
               label.form-label(for='email') Email Address
