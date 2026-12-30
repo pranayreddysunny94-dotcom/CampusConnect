@@ -1,0 +1,52 @@
+
+extends layout.pug
+
+block content
+  .container.py-4
+    h1.page-heading Registration Confirmation
+
+    .alert.alert-success(role='alert')
+      h2.h5 Registration Submitted
+      p.mb-0 Your registration details are displayed below.
+
+    .card.shadow-sm
+      .card-body
+        h2.h4 Event Details
+
+        p
+          strong Event Name:
+          |  #{event.eventName}
+
+        p
+          strong Event ID:
+          |  #{event.eventId}
+
+        p
+          strong Organizing Department:
+          |  #{event.department}
+
+        p
+          strong Event Date:
+          |  #{event.date}
+
+        hr
+
+        h2.h4 Student Details
+
+        p
+          strong Student Name:
+          |  #{student.name}
+
+        p
+          strong Hall-ticket Number:
+          |  #{student.hallTicket}
+
+        p
+          strong Department:
+          |  #{student.department}
+
+        p
+          strong Email:
+          |  #{student.email}
+
+        a.btn.btn-dark.mt-3(href='/events') Back to Academic Events

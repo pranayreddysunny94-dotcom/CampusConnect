@@ -48,18 +48,18 @@ block content
         if event.status === 'Open'
           h3.h5.mt-4 Registration Form
 
-          form(action='#', method='get')
+          form(action='/register/' + event.eventId, method='post')
             .mb-3
               label.form-label(for='studentName') Student Name
-              input#studentName.form-control(type='text', required)
+              input#studentName.form-control(type='text', name='studentName', required)
 
             .mb-3
               label.form-label(for='hallTicket') Hall-ticket Number
-              input#hallTicket.form-control(type='text', required)
+              input#hallTicket.form-control(type='text', name='hallTicket', required)
 
             .mb-3
               label.form-label(for='department') Department
-              select#department.form-select(required)
+              select#department.form-select(name='department', required)
                 option(value='') Select Department
                 option(value='Computer Science') Computer Science
                 option(value='Artificial Intelligence') Artificial Intelligence
@@ -68,9 +68,9 @@ block content
 
             .mb-3
               label.form-label(for='email') Email Address
-              input#email.form-control(type='email', required)
+              input#email.form-control(type='email', name='email', required)
 
-            button.btn.btn-dark(type='submit') Register (Preview Only)
+            button.btn.btn-dark(type='submit') Register
 
         else
           .alert.alert-warning.mt-4(role='alert')
