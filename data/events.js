@@ -16,7 +16,7 @@ const events = [
     },
     {
         eventId: "ACT102",
-        eventName: "Artificial Intelligence Hackathon",
+        eventName: "National Artificial Intelligence Hackathon",
         category: "Hackathon",
         department: "Department of Artificial Intelligence",
         description: "A coding competition focused on solving real-world AI problems.",
@@ -26,7 +26,7 @@ const events = [
         coordinator: "Dr. Priya",
         capacity: 80,
         deadline: "2027-01-17",
-        status: "Open"
+        status: "Closed"
     },
     {
         eventId: "ACT103",
@@ -69,6 +69,20 @@ const events = [
         capacity: 60,
         deadline: "2027-02-07",
         status: "Closed"
+    },
+    {
+        eventId: "ACT106",
+        eventName: "Cyber Security Awareness Workshop",
+        category: "Technical Workshop",
+        department: "Department of Information Technology",
+        description: "A workshop covering cybersecurity fundamentals, online safety and threat awareness.",
+        date: "2027-02-15",
+        time: "10:30 AM",
+        venue: "IT Laboratory",
+        coordinator: "Dr. Naveen",
+        capacity: 90,
+        deadline: "2027-02-12",
+        status: "Open"
     }
 ];
 
