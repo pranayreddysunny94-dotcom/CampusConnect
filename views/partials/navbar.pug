@@ -1,0 +1,30 @@
+nav.navbar.navbar-expand-lg.navbar-light.border-top.border-bottom(aria-label='Main navigation')
+  .container
+    a.navbar-brand.d-lg-none(href='/') CampusConnect
+    button.navbar-toggler(type='button', data-bs-toggle='collapse', data-bs-target='#mainNav', aria-controls='mainNav', aria-expanded='false', aria-label='Toggle navigation')
+      span.navbar-toggler-icon
+    #mainNav.collapse.navbar-collapse
+      ul.navbar-nav.w-100.justify-content-between
+        li.nav-item
+          a.nav-link(href='/', class=title === 'Home' ? 'active' : '') Home
+        li.nav-item
+          a.nav-link(href='/about', class=title === 'About' ? 'active' : '') About
+        li.nav-item
+          a.nav-link(href='/academics', class=title === 'Academics' ? 'active' : '') Academics
+        li.nav-item
+          a.nav-link(href='/research', class=title === 'Research' ? 'active' : '') Research
+        li.nav-item
+          a.nav-link(href='/campus-life', class=title === 'Campus Life' ? 'active' : '') Campus Life
+        li.nav-item.dropdown
+          a.nav-link.dropdown-toggle(href='#', role='button', data-bs-toggle='dropdown', aria-expanded='false') News & Events
+          ul.dropdown-menu
+            li
+              a.dropdown-item(href='/news') News and Announcements
+            li
+              a.dropdown-item(href='/events') Academic Events
+            li
+              a.dropdown-item(href='/calendar') Event Calendar
+        li.nav-item
+          a.nav-link(href='/student-services') Student Services
+        li.nav-item
+          a.nav-link(href='/contact') Contact Us

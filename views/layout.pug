@@ -1,0 +1,16 @@
+doctype html
+html(lang='en')
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport', content='width=device-width, initial-scale=1')
+    title #{title} | CampusConnect
+    link(rel='stylesheet', href='/vendor/bootstrap/css/bootstrap.min.css')
+    link(rel='stylesheet', href='/css/style.css')
+  body
+    a.visually-hidden-focusable.skip-link(href='#main-content') Skip to main content
+    include partials/header.pug
+    include partials/navbar.pug
+    main#main-content.flex-grow-1
+      block content
+    include partials/footer.pug
+    script(src='/vendor/bootstrap/js/bootstrap.bundle.min.js')

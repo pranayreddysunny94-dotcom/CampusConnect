@@ -1,0 +1,23 @@
+extends layout.pug
+block content
+  .container.py-4
+    h1.page-heading Student Services
+    .row.g-3
+      .col-md-4
+        .card.h-100
+          .card-body
+            h2.h5 Academic Opportunities
+            p Discover upcoming university activities.
+            a.btn.btn-outline-dark(href='/events') Browse Events
+      .col-md-4
+        .card.h-100
+          .card-body
+            h2.h5 Event Registration
+            p Preview the student registration interface.
+            a.btn.btn-outline-dark(href='/register') Registration Form
+      .col-md-4
+        .card.h-100
+          .card-body
+            h2.h5 Student Assistance
+            p Information about academic support.
+            a.btn.btn-outline-dark(href='/contact') Contact Us

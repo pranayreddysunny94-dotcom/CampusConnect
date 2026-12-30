@@ -1,0 +1,33 @@
+
+extends layout.pug
+
+block content
+  .container.py-4
+    h1.page-heading Academic Events
+    p Explore upcoming university academic activities and register for available events.
+
+    .table-responsive
+      table.table.table-bordered.align-middle
+        caption Illustrative academic event schedule
+        thead.table-light
+          tr
+            th(scope='col') ID
+            th(scope='col') Event
+            th(scope='col') Category
+            th(scope='col') Date
+            th(scope='col') Status
+            th(scope='col') Action
+        tbody
+          each event in events
+            tr
+              td= event.eventId
+              td= event.eventName
+              td= event.category
+              td= event.date
+              td
+                if event.status === 'Open'
+                  span.badge.bg-success Open
+                else
+                  span.badge.bg-danger Closed
+              td
+                a.btn.btn-outline-dark.btn-sm(href='/events/' + event.eventId) View Details

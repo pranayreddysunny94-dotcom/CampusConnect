@@ -1,0 +1,92 @@
+
+extends layout.pug
+
+block content
+  section.hero.border-bottom
+    .container.py-4
+      .row.align-items-center.g-4
+        .col-12.col-lg-6
+          h1.display-5.fw-bold Discover. Learn. Participate.
+          p.lead Your gateway to university academic events, innovation and learning opportunities.
+          .d-flex.flex-wrap.gap-2
+            a.btn.btn-dark(href='/events') Explore Events
+            a.btn.btn-outline-dark(href='/calendar') Academic Calendar
+        .col-12.col-lg-6
+          img.img-fluid.campus-art(src='/images/campus.svg', alt='Illustrative line drawing of a university academic building')
+
+  .container.py-4
+    .row.g-3
+      .col-12.col-md-6
+        section.card.h-100
+          .card-header.d-flex.justify-content-between.align-items-center.gap-2
+            h2.h5.mb-0 Latest Announcements
+            a.small(href='/news') View All
+          ul.list-group.list-group-flush
+            each announcement in announcements
+              li.list-group-item.d-flex.justify-content-between.gap-2
+                span= announcement.title
+                time.small.text-secondary= announcement.date
+
+      .col-12.col-md-6
+        section.card.h-100
+          .card-header.d-flex.justify-content-between.align-items-center.gap-2
+            h2.h5.mb-0 Upcoming Academic Events
+            a.small(href='/calendar') Calendar
+          .card-body
+            each event in events
+              .event-row.d-flex.align-items-center.flex-wrap.gap-3.pb-3.mb-3.border-bottom
+                .date-tile
+                  span= new Date(event.date).toLocaleString('en-US', { month: 'short' }).toUpperCase()
+                  strong= new Date(event.date).getDate()
+                .flex-grow-1
+                  h3.h6.mb-1= event.eventName
+                  p.small.mb-1= event.venue
+                  p.small.mb-0
+                    strong Registration:
+                    |  #{event.status}
+                a.btn.btn-outline-dark.btn-sm(href='/events/' + event.eventId) View Details
+
+    section.mt-4(aria-labelledby='community-title')
+      h2.h4.text-center.mb-3#community-title Explore Our Academic Community
+      .row.g-3
+        .col-12.col-sm-6.col-md-4.col-lg-2
+          a.community-card.card.h-100.text-decoration-none(href='/academics')
+            .card-body.text-center
+              span.community-icon(aria-hidden='true') 01
+              h3.h6 Academics
+              p.small.mb-0 Programmes and departments
+
+        .col-12.col-sm-6.col-md-4.col-lg-2
+          a.community-card.card.h-100.text-decoration-none(href='/research')
+            .card-body.text-center
+              span.community-icon(aria-hidden='true') 02
+              h3.h6 Research
+              p.small.mb-0 Projects and innovation
+
+        .col-12.col-sm-6.col-md-4.col-lg-2
+          a.community-card.card.h-100.text-decoration-none(href='/campus-life')
+            .card-body.text-center
+              span.community-icon(aria-hidden='true') 03
+              h3.h6 Campus Life
+              p.small.mb-0 Clubs and student engagement
+
+        .col-12.col-sm-6.col-md-4.col-lg-2
+          a.community-card.card.h-100.text-decoration-none(href='/events')
+            .card-body.text-center
+              span.community-icon(aria-hidden='true') 04
+              h3.h6 Events
+              p.small.mb-0 Workshops and seminars
+
+        .col-12.col-sm-6.col-md-4.col-lg-2
+          a.community-card.card.h-100.text-decoration-none(href='/student-services')
+            .card-body.text-center
+              span.community-icon(aria-hidden='true') 05
+              h3.h6 Student Services
+              p.small.mb-0 Registration and academic support
+
+        .col-12.col-sm-6.col-md-4.col-lg-2
+          a.community-card.card.h-100.text-decoration-none(href='/news')
+            .card-body.text-center
+              span.community-icon(aria-hidden='true') 06
+              h3.h6 Achievements
+              p.small.mb-0 Student and faculty highlights

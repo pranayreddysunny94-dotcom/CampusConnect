@@ -1,0 +1,27 @@
+extends layout.pug
+block content
+  .container.py-4
+    h1.page-heading Event Calendar
+    p Sample February 2027 schedule. This is a static agenda layout.
+    .list-group
+      .list-group-item.d-flex.align-items-center.gap-3
+        .date-tile
+          span FEB
+          strong 12
+        div
+          h2.h5.mb-1 Full-Stack Development Workshop
+          a(href='/events/ACT101') View event details
+      .list-group-item.d-flex.align-items-center.gap-3
+        .date-tile
+          span FEB
+          strong 18
+        div
+          h2.h5.mb-1 Artificial Intelligence Hackathon
+          p.mb-0 Innovation Centre
+      .list-group-item.d-flex.align-items-center.gap-3
+        .date-tile
+          span FEB
+          strong 28
+        div
+          h2.h5.mb-1 Research Methodology Seminar
+          p.mb-0 Seminar Hall

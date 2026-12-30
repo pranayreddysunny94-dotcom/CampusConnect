@@ -1,0 +1,55 @@
+
+extends layout.pug
+
+block content
+  .container.py-4
+    h1.page-heading Student Registration
+
+    .card.shadow-sm
+      .card-body
+        h2.h4= event.eventName
+
+        p
+          strong Event ID:
+          |  #{event.eventId}
+
+        p
+          strong Date:
+          |  #{event.date}
+
+        p
+          strong Venue:
+          |  #{event.venue}
+
+        p
+          strong Registration Deadline:
+          |  #{event.deadline}
+
+        if event.status === 'Open'
+          h3.h5.mt-4 Registration Form
+
+          form(action='#', method='get')
+            .mb-3
+              label.form-label(for='studentName') Student Name
+              input#studentName.form-control(type='text', required)
+
+            .mb-3
+              label.form-label(for='hallTicket') Hall-ticket Number
+              input#hallTicket.form-control(type='text', required)
+
+            .mb-3
+              label.form-label(for='department') Department
+              input#department.form-control(type='text', required)
+
+            .mb-3
+              label.form-label(for='email') Email Address
+              input#email.form-control(type='email', required)
+
+            button.btn.btn-dark(type='submit') Register (Preview Only)
+
+        else
+          .alert.alert-warning.mt-4(role='alert')
+            h3.h5 Registration Closed
+            p.mb-0 Registration for this academic event is currently closed.
+
+        a.btn.btn-outline-dark.mt-3(href='/events') Back to Academic Events
